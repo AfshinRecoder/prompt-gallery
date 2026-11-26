@@ -1,0 +1,8 @@
+{
+  "name": "نگارخانه پرامت",
+  "description": "آرشیو آفلاین و بصری پرامت‌های تولید عکس هوش مصنوعی با پیش‌نمایش ۵ تصویری و ذخیره محلی روی ویندوز",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

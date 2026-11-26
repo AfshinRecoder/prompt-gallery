@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>گالری پرامت Prompt Gallery</title>
+    <meta name="author" content="AfshinRecoder" />
+    <meta name="publisher" content="AfshinRecoder" />
+    <meta
+      name="description"
+      content="آرشیو آفلاین و بصری پرامت‌های تولید عکس هوش مصنوعی با پیش‌نمایش ۵ تصویری و ذخیره محلی"
+    />
+    <meta property="og:title" content="گالری پرامت Prompt Gallery" />
+    <meta
+      property="og:description"
+      content="آرشیو آفلاین و بصری پرامت‌های تولید عکس هوش مصنوعی با پیش‌نمایش ۵ تصویری و ذخیره محلی"
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#EAF2FB" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="گالری پرامت Prompt Gallery" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('pv_theme') || 'light';
+          var lang = localStorage.getItem('pv_lang') || 'fa';
+          var root = document.documentElement;
+          if (theme === 'dark') root.classList.add('dark');
+          else root.classList.remove('dark');
+          root.lang = lang;
+          root.dir = lang === 'fa' ? 'rtl' : 'ltr';
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="nova-canvas text-slate-900 dark:text-slate-100 antialiased selection:bg-sky-500/25 selection:text-sky-900 dark:selection:text-sky-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
