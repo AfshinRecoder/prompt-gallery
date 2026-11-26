@@ -1,76 +1,104 @@
 <div align="center">
 
-# گالری پرامت — Prompt Gallery
+# ✨ گالری پرامت — Prompt Gallery
 
-**آرشیو آفلاین و بصری پرامت‌های تولید تصویر هوش مصنوعی**
+**آرشیو آفلاین و بصریِ پرامت‌های تولید تصویر هوش مصنوعی**
 
-An offline, visual archive for AI image-generation prompts — with 5-image previews, a local database, multi-user profiles, and a native Windows desktop app.
+تصوّر تو، منظم و زیبا. 💎
+*Your imagination, beautifully organized.*
+
+![Platform](https://img.shields.io/badge/platform-Windows-blue?style=flat-square)
+![Electron](https://img.shields.io/badge/Electron-desktop-2b2e3a?style=flat-square)
+![React](https://img.shields.io/badge/React-19-61dafb?style=flat-square)
+![Offline](https://img.shields.io/badge/100%25-offline-16a34a?style=flat-square)
+
+<br>
+
+![گالری پرامت — نمای تیره](docs/screenshot-dark.png)
 
 </div>
 
 ---
 
-## ✨ Features / امکانات
+## 🌟 چرا گالری پرامت؟
 
-- 🗂️ **Offline-first** — all prompts and images are stored locally in **IndexedDB**; no server, no account required.
-- 🖼️ **Visual prompt cards** with up to 5 image variations per prompt and a slideshow mode.
-- 👥 **Multi-user profiles** (optional PIN/password per user) with a "liquid glass" login screen.
-- ⭐ Favorites, search, sort, grid density (2/3/4), and a review workflow.
-- ✨ **Inspiration hub** + **analytics** dashboard.
-- 💾 **Backup / restore** your whole library (export & import).
-- 🌗 Light/Dark theme and **fa/en** bilingual UI (RTL supported).
-- 🖥️ Packaged as a **native Windows desktop app** with Electron.
+گالری پرامت یک **اپ دسکتاپ آفلاین** برای جمع‌آوری، دسته‌بندی و مرور **پرامت‌های تولید تصویر هوش مصنوعی** است. همه‌چیز روی کامپیوتر خودت ذخیره می‌شه؛ بدون سرور، بدون اکانت، بدون اینترنت.
 
-## 🧱 Tech Stack
+### 🖼️ تصاویر
+
+<div align="center">
+<table>
+<tr>
+<td align="center"><b>تم تیره</b><br><img src="docs/screenshot-dark.png" width="430" alt="تم تیره"/></td>
+<td align="center"><b>تم روشن</b><br><img src="docs/screenshot-light.png" width="430" alt="تم روشن"/></td>
+</tr>
+</table>
+</div>
+
+---
+
+## ✨ امکانات
+
+- 🗂️ **کاملاً آفلاین** — پرامت‌ها و تصویرها در دیتابیس محلی (IndexedDB) ذخیره می‌شن؛ بدون نیاز به سرور یا اینترنت.
+- 🎴 **کارت پرامت بصری** با تا ۵ تصویر برای هر پرامت و حالت **اسلایدشو** خودکار.
+- 👥 **پروفایل‌های چند‌کاربره** با رمز/پین اختیاری برای هر کاربر و صفحه‌ی ورود شیشه‌ای (Liquid Glass).
+- ⭐ **علاقه‌مندی‌ها، جست‌وجو، مرتب‌سازی** و چگالی شبکه (۲/۳/۴ ستون).
+- 📝 **گردش کار بازبینی (Review)** — پرامت‌های در حال ساخت را جدا نگه دار و بعد به گالری منتقل کن.
+- ✨ **مرکز الهام (Inspiration)** برای ذخیره‌ی ایده‌های خام و تبدیلشان به پرامت.
+- 📊 **داشبورد آنالیتیکس** برای آمار پرامت‌ها، کپی‌ها و فعالیت‌ها.
+- 💾 **پشتیبان‌گیری و بازیابی** کل کتابخانه (Export / Import).
+- 🌗 **تم روشن و تیره** و رابط **دوزبانه‌ی فارسی/انگلیسی** با پشتیبانی کامل RTL.
+- 🔤 **فونت‌های داخلی** (Vazirmatn، Outfit، Plus Jakarta Sans، JetBrains Mono) — بدون هیچ وابستگی آنلاین.
+- 🖥️ بسته‌بندی‌شده به‌صورت **نرم‌افزار دسکتاپ ویندوز** با Electron.
+
+## 🧱 تکنولوژی‌ها
 
 - [React 19](https://react.dev/) + [Vite 8](https://vite.dev/) + [TypeScript](https://www.typescriptlang.org/)
 - [Tailwind CSS v4](https://tailwindcss.com/) + [lucide-react](https://lucide.dev/) + [motion](https://motion.dev/)
-- [Three.js](https://threejs.org/) for the hero scene
-- Self-hosted fonts via [Fontsource](https://fontsource.org/) (Vazirmatn, Outfit, Plus Jakarta Sans, JetBrains Mono) — fully offline
-- [Electron](https://www.electronjs.org/) + [electron-builder](https://www.electron.build/) for the desktop build
+- [Three.js](https://threejs.org/) برای صحنه‌ی سه‌بعدی هدر
+- فونت‌های خودمیزبان از [Fontsource](https://fontsource.org/) — کاملاً آفلاین
+- [Electron](https://www.electronjs.org/) + [electron-builder](https://www.electron.build/) برای نسخه‌ی دسکتاپ
 
-## 🚀 Getting started (web / dev)
-
-```bash
-npm install
-npm run dev      # start Vite dev server
-npm run build    # production web build into dist/
-```
-
-> Note: this project uses `--legacy-peer-deps` for npm (a pinned esbuild/Vite peer
-> conflict). It is enabled automatically via the committed `.npmrc`.
-
-## 🖥️ Build the Windows installer (.exe)
+## 🚀 اجرای پروژه (وب / توسعه)
 
 ```bash
-npm run build                      # build the web app first
-npx electron-builder --win --x64   # package the NSIS installer into release/
+npm install          # به‌خاطر تعارض peer، خودکار با legacy-peer-deps (از .npmrc)
+npm run dev          # راه‌اندازی سرور توسعه‌ی Vite
+npm run build        # بیلد نسخه‌ی وب در dist/
 ```
 
-The installer is written to `release/PromptGallery-Setup-<version>.exe`.
+## 🖥️ ساخت فایل نصبی ویندوز (.exe)
 
-### Automatic builds (CI)
+```bash
+npm run build                       # اول نسخه‌ی وب را بیلد کن
+npx electron-builder --win --x64    # ساخت نصب‌کننده NSIS در release/
+```
 
-A GitHub Actions workflow (`.github/workflows/build.yml`) builds the installer and
-attaches it to a **GitHub Release** every time you push a tag that starts with `v`
-(for example `v1.0.4`). You can also run it manually from the **Actions** tab.
+خروجی: `release/PromptGallery-Setup-<version>.exe`
 
-## 📁 Project structure
+### 🤖 بیلد خودکار (CI)
+
+یک workflow در گیت‌هاب اکشنز (`.github/workflows/build.yml`) هر بار که **تگی با پیشوند `v`** پوش بشه (مثلاً `v1.0.4`)، فایل `.exe` را می‌سازد و به‌صورت خودکار در **Releases** قرار می‌دهد. می‌توانی از تب **Actions** هم دستی اجراش کنی.
+
+## 📁 ساختار پروژه
 
 ```
-electron/        Electron main process + app icon
-public/          PWA icons and static assets
+electron/        پروسه‌ی اصلی Electron + آیکون برنامه
+public/          آیکون‌های PWA و فایل‌های ثابت
 src/
-  components/    UI components (cards, modals, login, views)
-  db/            IndexedDB data layer, backup/restore, auth
-  hooks/         React hooks
-  types/         Shared TypeScript types
-  App.tsx        Main application
-index.html       Entry HTML
-vite.config.ts   Vite + PWA configuration
+  components/    کامپوننت‌های رابط (کارت‌ها، مودال‌ها، ورود، نماها)
+  db/            لایه‌ی داده روی IndexedDB، پشتیبان‌گیری/بازیابی، احراز هویت
+  hooks/         هوک‌های React
+  types/         تایپ‌های مشترک TypeScript
+  App.tsx        بدنه‌ی اصلی برنامه
+index.html       ورودی HTML
+vite.config.ts   پیکربندی Vite + PWA
 ```
 
-## 📄 License
+## 📄 لایسنس
 
-© **AfshinRecoder** — All rights reserved. No license is granted to use, copy, or
-redistribute this software without explicit permission.
+© **AfshinRecoder** — تمام حقوق محفوظ است. استفاده، کپی یا توزیع این نرم‌افزار بدون اجازه‌ی صریح مجاز نیست.
+
+---
+
+<div align="center">ساخته‌شده با ❤️ توسط <b>AfshinRecoder</b></div>
